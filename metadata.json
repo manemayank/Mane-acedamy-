@@ -1,0 +1,6 @@
+{
+  "name": "Mane Academy",
+  "description": "Premium Coaching Class app for UPSC, MPSC, SSC, Banking and Foundation Courses with modern course materials, PDF library, and articles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Premium Shield Crest with Golden-Orange Gradient Outline -->
+    <path
+        android:pathData="M54,22 L82,22 L82,56 C82,70 70,82 54,88 C38,82 26,70 26,56 L26,22 Z"
+        android:fillColor="#111827"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="26"
+                android:startY="22"
+                android:endX="82"
+                android:endY="88">
+                <item android:offset="0.0" android:color="#FDE047" /> <!-- bright yellow-gold -->
+                <item android:offset="0.5" android:color="#F59E0B" /> <!-- amber gold -->
+                <item android:offset="1.0" android:color="#D97706" /> <!-- deep golden bronze -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Star of Excellence at Top Center of Shield -->
+    <path
+        android:pathData="M54,28 L56.5,33 L62,33.5 L58,37.5 L59,43 L54,40.5 L49,43 L50,37.5 L46,33.5 L51.5,33 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="46"
+                android:startY="28"
+                android:endX="62"
+                android:endY="43">
+                <item android:offset="0.0" android:color="#FEF08A" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Elegant Graduation Cap inside the Shield -->
+    <!-- Cap Diamond -->
+    <path
+        android:pathData="M54,42 L70,47 L54,52 L38,47 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="42"
+                android:endX="70"
+                android:endY="52">
+                <item android:offset="0.0" android:color="#FDE047" />
+                <item android:offset="1.0" android:color="#D97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Cap Base -->
+    <path
+        android:pathData="M46,49.5 L46,53 C46,56 50,58 54,58 C58,58 62,56 62,53 L62,49.5"
+        android:strokeWidth="2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="46"
+                android:startY="49"
+                android:endX="62"
+                android:endY="58">
+                <item android:offset="0.0" android:color="#F59E0B" />
+                <item android:offset="1.0" android:color="#B45309" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Cap Tassel -->
+    <path
+        android:pathData="M63,48 L67,52 L67,57"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="63"
+                android:startY="48"
+                android:endX="67"
+                android:endY="57">
+                <item android:offset="0.0" android:color="#FDE047" />
+                <item android:offset="1.0" android:color="#D97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Open Book of Wisdom / Civil Services Knowledge -->
+    <!-- Left Page -->
+    <path
+        android:pathData="M54,64 C48,62 42,62 36,64 L36,73 C42,71 48,71 54,73 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="36"
+                android:startY="62"
+                android:endX="54"
+                android:endY="73">
+                <item android:offset="0.0" android:color="#FEF08A" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Right Page -->
+    <path
+        android:pathData="M54,64 C60,62 66,62 72,64 L72,73 C66,71 60,71 54,73 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="62"
+                android:endX="72"
+                android:endY="73">
+                <item android:offset="0.0" android:color="#FEF08A" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Brand Label Accent: 'M A' (Mane Academy) inside lower emblem -->
+    <path
+        android:pathData="M48,80 L51,80 L52,82 L53,80 L56,80"
+        android:strokeWidth="1"
+        android:strokeColor="#FDE047"
+        android:strokeLineCap="round" />
+</vector>
